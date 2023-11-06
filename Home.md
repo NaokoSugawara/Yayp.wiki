@@ -6,6 +6,6 @@ Welcome to the Yayp wiki!
 
 * [Feature List](https://github.com/NaokoSugawara/Yayp/wiki/Feature-List)
 * [Schema](https://github.com/NaokoSugawara/Yayp/wiki/Schema)
-* Sample State
+* [Sample State](https://github.com/NaokoSugawara/Yayp/wiki/Sample-State)
 * Frontend Routes and Components
 * Backend Routes
