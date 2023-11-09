@@ -14,6 +14,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 * has_many :reviews
+* has_many :business
 
 ### reviews
 
@@ -29,3 +30,23 @@
 * author_id references users
 * index on author_id
 * belongs_to :author
+
+### Business
+
+| **column name** | **data type** | **details**           |
+|-----------------|:-------------:|-----------------------|
+| business_id     |     bigint    | not null, primary key |
+| name            |     string    | not null              |
+| address         |     string    | not null              |
+| city            |     string    | not null              |
+| state           |     string    | not null              |
+| postal_code     |     string    | not null              |
+| stars           |    integer    | not null              |
+| review_count    |    integer    | not null              |
+| categories      |     arary     | not null              |
+| hours           |     object    |                       |
+| owner_id        |     bigint    | not null              |
+
+* owner_id references users
+* index on owner_id 
+* belongs_to :owner
