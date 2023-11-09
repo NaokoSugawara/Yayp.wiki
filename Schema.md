@@ -37,7 +37,7 @@
 
 | **column name** | **data type** | **details**           |
 |-----------------|:-------------:|-----------------------|
-| business_id     |     bigint    | not null, primary key |
+| id              |     bigint    | not null, primary key |
 | name            |     string    | not null              |
 | address         |     string    | not null              |
 | city            |     string    | not null              |
@@ -51,4 +51,5 @@
 
 * owner_id references users
 * index on owner_id 
+* has_many reviews
 * belongs_to :owner
