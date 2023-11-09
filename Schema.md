@@ -50,6 +50,6 @@
 | owner_id        |     bigint    | not null              |
 
 * owner_id references users
-* index on owner_id 
+* index on owner_id, business_id
 * has_many reviews
 * belongs_to :owner
