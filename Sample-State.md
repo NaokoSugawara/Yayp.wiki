@@ -3,7 +3,9 @@
     users: {
         1:{
             "user_id": "123",
-            "username": "Eddie Bauer",
+            "first_name": "Eddie",
+            "last_name": "Bouwer",
+            "zipcode": "11104",
             "email": "oaiyosa@gmail.com"
         }
     }
