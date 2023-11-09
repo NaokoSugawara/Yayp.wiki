@@ -17,7 +17,7 @@
         }
     }
     
-    business: {
+    businesses: {
         1:{
             "business_id": "12345",
             "name": "Minion Restaurant",
