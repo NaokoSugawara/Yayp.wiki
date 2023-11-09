@@ -1,5 +1,5 @@
 
-### [HTML]
+### HTML
 GET / - StaticPagesController#FrontendIndex
 ### API Endpoints
 [users]
