@@ -9,7 +9,6 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 ### <code>reviews<code> 
-* GET /api/reviews - returns reviews of the business
 * GET /api/reviews /:id - returns a review
 * POST /api/reviews - creates a review
 * PATCH /api/reviews /:id - edit a review
@@ -17,3 +16,4 @@
 ### <code>businesses<code>
 * GET /api/businesses- returns businesses
 * GET /api/businesses/:id - shows a business
+* GET /api/businesses/:id/reviews - shows all the reviews for the businesses
