@@ -33,7 +33,7 @@
 * belongs_to :author
 * belongs_to :business
 
-### Business
+### businesses
 
 | **column name** | **data type** | **details**           |
 |-----------------|:-------------:|-----------------------|
