@@ -20,3 +20,5 @@ Yayp, a Yelp clone, is a restaurant business application that allows users to lo
 
 ## Map - Google Maps(11/23, 2 days)
 * The location can be seen in Map on business page
+
+## Production README(11/23, 0.5 days)
