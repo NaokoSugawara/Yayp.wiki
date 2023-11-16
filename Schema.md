@@ -47,8 +47,7 @@
 | postal_code     |     string    | not null              |
 | stars           |    integer    | not null              |
 | review_count    |    integer    | not null              |
-| categories      |     arary     | not null              |
-| hours           |     object    |                       |
+| hours           |     string    |                       |
 | owner_id        |     bigint    | not null              |
 
 * owner_id references users
