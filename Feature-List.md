@@ -7,10 +7,8 @@ Yayp, a Yelp clone, is a restaurant business application that allows users to lo
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (writing reviews)
 
-## Business Page(11/17, 2 days)
-* Logged in users can create business page
+## Business Show Page(11/17, 2 days)
 * Users can view a list of their business pages
-* Logged in users can edit their business page
 
 ## Search/Filters(11/19, 2 days)
 * Users can search for places for food through text 
