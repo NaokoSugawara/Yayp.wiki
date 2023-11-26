@@ -45,6 +45,8 @@
 | city            |     string    | not null              |
 | state           |     string    | not null              |
 | zipcode         |     string    | not null              |
+| website         |     string    | not null              |
+| tel             |     string    | not null              |
 | stars           |    integer    | not null              |
 | review_count    |    integer    | not null              |
 | hours           |     string    |                       |
